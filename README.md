@@ -1,10 +1,31 @@
-# 💫 About Me:
-🔭I’m currently working on full-stack projects and leveling up my dev skills. <br>👯  I’m open to collaborating — feel free to DM me,<br>🤝  I’d love to connect with anyone <3<br>🌱 Currently diving deeper into MERN stack<br>
+## Hi, I'm Danley 👋
 
+Full-stack developer and BSIT student at the University of Cebu (graduating 2027). I build Laravel APIs, React web apps and React Native mobile apps, and I write tests that check they stay correct when requests run at the same time.
 
-## 🌐 Socials:
-[![Facebook](https://img.shields.io/badge/Facebook-%231877F2.svg?logo=Facebook&logoColor=white)](https://facebook.com/https://web.facebook.com/danley.galan.1) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:galandanley701254@gmail.com) 
+**Open to software engineering internships.** [LinkedIn](https://www.linkedin.com/in/danley-galan-abb26b392/) · [Email](mailto:galandanley701254@gmail.com)
 
-# 💻 Tech Stack:
-![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![React Native](https://img.shields.io/badge/react_native-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![React Query](https://img.shields.io/badge/-React%20Query-FF4154?style=for-the-badge&logo=react%20query&logoColor=white) ![React Router](https://img.shields.io/badge/React_Router-CA4245?style=for-the-badge&logo=react-router&logoColor=white) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![C#](https://img.shields.io/badge/c%23-%23239120.svg?style=for-the-badge&logo=csharp&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![JWT](https://img.shields.io/badge/JWT-black?style=for-the-badge&logo=JSON%20web%20tokens) ![DaisyUI](https://img.shields.io/badge/daisyui-5A0EF8?style=for-the-badge&logo=daisyui&logoColor=white) ![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white)
+### ⭐ Featured: [AbotSari](https://github.com/Zagreeed/AbotSari-ShowCase)
+A platform that turns neighborhood sari-sari stores into parcel pickup and cash-on-delivery points. I'm the sole developer of all three apps.
 
+- **3 apps:** Laravel 13 REST API (209 operations), Expo / React Native Android app, React admin console
+- **1,600+ automated tests**, including 19 concurrency tests run in CI against real MySQL to rule out double payouts and duplicate parcel claims
+- **Deployed** on AWS EC2 with Docker Compose, a queue worker, a scheduler and nightly backups
+
+### Other projects
+- [**Computer Lab Reservation System**](https://github.com/Zagreeed/SysArch_Project_Galan): PC booking and sit-in tracking for 5 labs (~300 PCs). Laravel, MySQL, Tailwind CSS.
+- [**Twitter Clone**](https://github.com/Zagreeed/Twitter-Clone-MERN): Social feed with JWT auth, posts and notifications. MongoDB, Express, React, Node.js.
+
+### Tech stack
+![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
+![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![React Native](https://img.shields.io/badge/React_Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Expo](https://img.shields.io/badge/Expo-000020?style=for-the-badge&logo=expo&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonwebservices&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
