@@ -12,7 +12,7 @@ A platform that turns neighborhood sari-sari stores into parcel pickup and cash-
 - **Deployed** on AWS EC2 with Docker Compose, a queue worker, a scheduler and nightly backups
 
 ### Other projects
-- [**Computer Lab Reservation System**](https://github.com/Zagreeed/SysArch_Project_Galan): PC booking and sit-in tracking for 5 labs (~300 PCs). Laravel, MySQL, Tailwind CSS.
+- [**Computer Lab Reservation System**](https://github.com/Zagreeed/Computer-Lab-Reservation-System): PC booking and sit-in tracking for 5 labs (~300 PCs). Laravel, MySQL, Tailwind CSS.
 - [**Twitter Clone**](https://github.com/Zagreeed/Twitter-Clone-MERN): Social feed with JWT auth, posts and notifications. MongoDB, Express, React, Node.js.
 
 ### Tech stack
